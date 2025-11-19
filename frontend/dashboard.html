@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linh Kiện Điện Tử - Dashboard</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top-nav">
+        <div class="logo">Linh Kiện Điện Tử</div>
+        <div class="search-bar">
+          <input type="text" placeholder="Tìm kiếm linh kiện, phụ kiện..." />
+          <button>Tìm kiếm</button>
+        </div>
+        <div class="quick-actions">
+          <span>Xin chào, Admin</span>
+          <span data-cart-count>0</span>
+          <a href="index.html">Trang chính</a>
+        </div>
+        <button class="mobile-toggle">☰</button>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a class="nav-pill" href="dashboard.html">Bảng điều khiển</a></li>
+          <li><a class="nav-pill" href="add.html">Thêm sản phẩm</a></li>
+          <li><a class="nav-pill" href="edit.html">Sửa sản phẩm</a></li>
+          <li><a class="nav-pill" href="table.html">Kho</a></li>
+          <li><a class="nav-pill" href="">Khách hàng</a></li>
+
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="section-header">
+        <h2>Dữ liệu tổng hợp LK_DienTu</h2>
+        <p>67 sản phẩm • 12 loại hàng • 4 nhà cung cấp • 5 nhân viên</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>Tổng doanh thu ghi nhận</h3>
+          <p>1.985.000₫</p>
+          <small>MaHD 1: 185.000₫ • MaHD 2: 1.800.000₫</small>
+        </div>
+        <div class="stat-card">
+          <h3>Đơn hàng đang xử lý</h3>
+          <p>1</p>
+          <small>Trạng thái = 'Mới' (MaHD 2)</small>
+        </div>
+        <div class="stat-card">
+          <h3>Tồn kho hiện hữu</h3>
+          <p>67 sản phẩm</p>
+          <small>Dựa trên bảng LK_Kho</small>
+        </div>
+        <div class="stat-card">
+          <h3>Khách hàng đăng ký</h3>
+          <p>3</p>
+          <small>Trần Thị B, Lê Minh C, Phạm Thu D</small>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Đơn hàng gần đây (LK_HoaDon)</h3>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Mã hóa đơn</th>
+                <th>Khách hàng</th>
+                <th>Giá trị</th>
+                <th>Trạng thái</th>
+                <th>Nhân viên</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>MaHD 1</td>
+                <td>Trần Thị B</td>
+                <td>185.000₫</td>
+                <td><span class="badge">Đã giao</span></td>
+                <td>Nhân viên: Nguyễn Văn A</td>
+              </tr>
+              <tr>
+                <td>MaHD 2</td>
+                <td>Lê Minh C</td>
+                <td>1.800.000₫</td>
+                <td><span class="badge">Mới</span></td>
+                <td>Nhân viên: Nguyễn Văn A</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <h4>Linh Kiện Điện Tử</h4>
+          <p>Chuyên sỉ & lẻ linh kiện chính hãng - giao nhanh 2h.</p>
+        </div>
+        <div>
+          <h4>Hỗ trợ</h4>
+          <p>Hotline: 1900 6868</p>
+          <p>Email: support@linhkien.vn</p>
+        </div>
+        <div>
+          <h4>Chi nhánh</h4>
+          <p>Quận 1, TP.HCM</p>
+          <p>Cầu Giấy, Hà Nội</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>

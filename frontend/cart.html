@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linh Kiện Điện Tử - Giỏ hàng</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top-nav">
+        <div class="logo">Linh Kiện Điện Tử</div>
+        <div class="search-bar">
+          <input type="text" placeholder="Tìm kiếm linh kiện, phụ kiện..." />
+          <button>Tìm kiếm</button>
+        </div>
+        <div class="quick-actions">
+          <span>Hỗ trợ 1900 6868</span>
+          <span data-cart-count>0</span>
+          <a href="login.html">Đăng nhập</a>
+        </div>
+        <button class="mobile-toggle">☰</button>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><button class="nav-pill">IC - MCU</button></li>
+          <li><button class="nav-pill">Cảm biến</button></li>
+          <li><button class="nav-pill">Nguồn & Pin</button></li>
+          <li><button class="nav-pill">Module RF</button></li>
+          <li><button class="nav-pill">LED & Hiển thị</button></li>
+          <li><button class="nav-pill">Dụng cụ hàn</button></li>
+          <li><button class="nav-pill">Robot & IoT</button></li>
+          <li><button class="nav-pill">Khuyến mãi</button></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="section-header">
+        <h2>Giỏ hàng - dữ liệu Hóa đơn MaHD 1</h2>
+        <p>Hàng lấy từ bảng LK_ChiTietHoaDon (Arduino Uno R3 & DS18B20)</p>
+      </div>
+
+      <div class="detail-grid">
+        <div class="card">
+          <div class="table-wrapper">
+            <table class="table">
+              <thead>
+                <tr>
+              <th>Mã SP</th>
+              <th>Sản phẩm</th>
+                  <th>Số lượng</th>
+                  <th>Giá</th>
+                  <th>Tạm tính</th>
+                </tr>
+              </thead>
+              <tbody class="cart-list"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Tổng thanh toán (TongTien = 185.000₫)</h3>
+          <div class="cart-summary">
+            <div>
+              <span>Tạm tính</span>
+              <span data-cart-total>0₫</span>
+            </div>
+            <div>
+              <span>Ưu đãi</span>
+              <span>-0₫</span>
+            </div>
+            <div>
+              <span>Thành tiền</span>
+              <span class="price" data-cart-total>0₫</span>
+            </div>
+          </div>
+          <a class="btn-primary" href="checkout.html">Tiến hành thanh toán</a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <h4>Linh Kiện Điện Tử</h4>
+          <p>Chuyên sỉ & lẻ linh kiện chính hãng - giao nhanh 2h.</p>
+        </div>
+        <div>
+          <h4>Hỗ trợ</h4>
+          <p>Hotline: 1900 6868</p>
+          <p>Email: support@linhkien.vn</p>
+        </div>
+        <div>
+          <h4>Chi nhánh</h4>
+          <p>Quận 1, TP.HCM</p>
+          <p>Cầu Giấy, Hà Nội</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>
+

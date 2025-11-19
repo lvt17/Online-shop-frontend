@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linh Kiện Điện Tử - Trang chủ</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top-nav">
+        <div class="logo">Linh Kiện Điện Tử</div>
+        <div class="search-bar">
+          <input type="text" placeholder="Tìm kiếm linh kiện, phụ kiện..." />
+          <button>Tìm kiếm</button>
+        </div>
+        <div class="quick-actions">
+          <span>Hỗ trợ 1900 6868</span>
+          <span data-cart-count>0</span>
+          <a href="login.html">Đăng nhập</a>
+        </div>
+        <button class="mobile-toggle">☰</button>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><button class="nav-pill">IC - MCU</button></li>
+          <li><button class="nav-pill">Cảm biến</button></li>
+          <li><button class="nav-pill">Nguồn & Pin</button></li>
+          <li><button class="nav-pill">Module RF</button></li>
+          <li><button class="nav-pill">LED & Hiển thị</button></li>
+          <li><button class="nav-pill">Dụng cụ hàn</button></li>
+          <li><button class="nav-pill">Robot & IoT</button></li>
+          <li><button class="nav-pill">Khuyến mãi</button></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div>
+          <div class="badge">67 sản phẩm • 12 danh mục • 4 nhà cung cấp</div>
+          <h1>Linh Kiện Điện Tử theo chuẩn cơ sở dữ liệu LK_DienTu</h1>
+          <p>
+            Dữ liệu được đồng bộ từ các bảng LK_SanPham, LK_LoaiSanPham và LK_NhaCungCap:
+            bo mạch Arduino, Raspberry Pi, module nguồn, cảm biến chuyên dụng...
+            Kho luôn cập nhật thông qua trigger TRG_CapNhatKho.
+          </p>
+          <a class="btn-primary" href="products.html">Xem toàn bộ danh mục</a>
+          <a class="btn-secondary" href="dashboard.html">Tổng quan kho hàng</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Linh kiện" />
+      </section>
+
+      <section>
+        <div class="section-header">
+          <h2>Danh mục nổi bật</h2>
+          <a href="products.html">Xem tất cả →</a>
+        </div>
+        <div class="categories-grid">
+          <div class="category-card">
+            <span>🧠</span>
+            <h4>Vi điều khiển</h4>
+            <p>Arduino, AVR, STM32</p>
+          </div>
+          <div class="category-card">
+            <span>📡</span>
+            <h4>Cảm biến</h4>
+            <p>Nhiệt độ, độ ẩm, chuyển động</p>
+          </div>
+          <div class="category-card">
+            <span>🔧</span>
+            <h4>Module</h4>
+            <p>Nguồn, Relay, RF, màn hình</p>
+          </div>
+          <div class="category-card">
+            <span>🔋</span>
+            <h4>Nguồn</h4>
+            <p>Adapter, Buck, Boost</p>
+          </div>
+          <div class="category-card">
+            <span>🛠️</span>
+            <h4>Công cụ</h4>
+            <p>Hàn, đồng hồ đo, dụng cụ sửa</p>
+          </div>
+          <div class="category-card">
+            <span>🍓</span>
+            <h4>Raspberry Pi</h4>
+            <p>Bo mạch và phụ kiện Pi</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <h2>Sản phẩm nổi bật</h2>
+          <a href="products.html">Xem thêm →</a>
+        </div>
+        <div class="products-grid">
+          <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" alt="Arduino Uno" />
+            <h3>Arduino Uno R3</h3>
+            <p>MaSP #1 • MaLoai Board phát triển</p>
+            <div class="price">150.000₫</div>
+            <div class="actions">
+              <a class="btn-primary" href="product_detail.html">Chi tiết</a>
+              <a class="btn-secondary" href="cart.html">Thêm giỏ</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="https://unsplash.com/photos/a-close-up-of-a-raspberry-board-on-a-table-BIHgNEaM394" alt="Raspberry Pi" />
+            <h3>Raspberry Pi 4B 4GB</h3>
+            <p>MaSP #5 • Nhà cung cấp LKD Việt</p>
+            <div class="price">1.800.000₫</div>
+            <div class="actions">
+              <a class="btn-primary" href="product_detail.html">Chi tiết</a>
+              <a class="btn-secondary" href="cart.html">Thêm giỏ</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=600&q=80" alt="Fingerprint sensor" />
+            <h3>Cảm biến vân tay R307</h3>
+            <p>MaSP #14 • Thuộc bảng LK_SanPham</p>
+            <div class="price">285.000₫</div>
+            <div class="actions">
+              <a class="btn-primary" href="product_detail.html">Chi tiết</a>
+              <a class="btn-secondary" href="cart.html">Thêm giỏ</a>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1488229297570-58520851e868?auto=format&fit=crop&w=600&q=80" alt="Relay module" />
+            <h3>Module Relay 4 kênh 5V</h3>
+            <p>MaSP #26 • Module điều khiển 
+              <br> </br>
+            </p>
+            <div class="price">85.000₫</div>
+            <div class="actions">
+              <a class="btn-primary" href="product_detail.html">Chi tiết</a>
+              <a class="btn-secondary" href="cart.html">Thêm giỏ</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <h4>Linh Kiện Điện Tử</h4>
+          <p>Chuyên sỉ & lẻ linh kiện chính hãng - giao nhanh 2h.</p>
+        </div>
+        <div>
+          <h4>Hỗ trợ</h4>
+          <p>Hotline: 1900 6868</p>
+          <p>Email: support@linhkien.vn</p>
+        </div>
+        <div>
+          <h4>Chi nhánh</h4>
+          <p>Quận 1, TP.HCM</p>
+          <p>Cầu Giấy, Hà Nội</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>
+

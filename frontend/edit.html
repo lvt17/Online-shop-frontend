@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linh Kiện Điện Tử - Sửa sản phẩm</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top-nav">
+        <div class="logo">Linh Kiện Điện Tử</div>
+        <div class="search-bar">
+          <input type="text" placeholder="Tìm kiếm linh kiện, phụ kiện..." />
+          <button>Tìm kiếm</button>
+        </div>
+        <div class="quick-actions">
+          <span>Xin chào, Admin</span>
+          <span data-cart-count>0</span>
+          <a href="dashboard.html">Dashboard</a>
+        </div>
+        <button class="mobile-toggle">☰</button>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a class="nav-pill" href="dashboard.html">Bảng điều khiển</a></li>
+          <li><a class="nav-pill" href="add.html">Thêm sản phẩm</a></li>
+          <li><a class="nav-pill" href="edit.html">Sửa sản phẩm</a></li>
+          <li><a class="nav-pill" href="table.html">Kho</a></li>
+
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="section-header">
+        <h2>Chỉnh sửa sản phẩm (LK_SanPham)</h2>
+        <select>
+          <option value="1">MaSP 1 - Arduino Uno R3</option>
+          <option value="3">MaSP 3 - ESP32 DevKit</option>
+          <option value="5">MaSP 5 - Raspberry Pi 4B 4GB</option>
+        </select>
+      </div>
+
+      <div class="card">
+        <form>
+          <div class="form-group">
+            <label>Tên sản phẩm</label>
+            <input type="text" value="Arduino Uno R3" />
+          </div>
+          <div class="form-group">
+            <label>Giá bán (₫)</label>
+            <input type="number" value="150000" />
+          </div>
+          <div class="form-group">
+            <label>Tồn kho</label>
+            <input type="number" value="120" />
+          </div>
+          <div class="form-group">
+            <label>Trạng thái</label>
+            <select>
+              <option>Còn hàng</option>
+              <option>Hết hàng</option>
+              <option>Đặt trước</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mô tả</label>
+            <textarea>Bo mạch Arduino Uno R3 (dòng Board phát triển, MaLoai 11).</textarea>
+          </div>
+          <div class="actions">
+            <button class="btn-secondary" type="button">Hủy</button>
+            <button class="btn-primary" type="submit">Lưu thay đổi</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <h4>Linh Kiện Điện Tử</h4>
+          <p>Chuyên sỉ & lẻ linh kiện chính hãng - giao nhanh 2h.</p>
+        </div>
+        <div>
+          <h4>Hỗ trợ</h4>
+          <p>Hotline: 1900 6868</p>
+          <p>Email: support@linhkien.vn</p>
+        </div>
+        <div>
+          <h4>Chi nhánh</h4>
+          <p>Quận 1, TP.HCM</p>
+          <p>Cầu Giấy, Hà Nội</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>

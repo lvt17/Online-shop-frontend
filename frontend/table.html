@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Danh sách linh kiện - LK Điện Tử</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER GIỐNG DASHBOARD -->
+    <header>
+      <div class="top-nav">
+        <div class="logo">Linh Kiện Điện Tử</div>
+
+        <div class="search-bar">
+          <input type="text" placeholder="Tìm kiếm linh kiện, phụ kiện..." />
+          <button>Tìm kiếm</button>
+        </div>
+
+        <div class="quick-actions">
+          <span>Xin chào, Admin</span>
+          <span data-cart-count>0</span>
+          <a href="index.html">Trang chính</a>
+        </div>
+
+        <button class="mobile-toggle">☰</button>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a class="nav-pill" href="dashboard.html">Bảng điều khiển</a></li>
+          <li><a class="nav-pill" href="add.html">Thêm sản phẩm</a></li>
+          <li><a class="nav-pill" href="edit.html">Sửa sản phẩm</a></li>
+          <li><a class="nav-pill active" href="table.html">Kho</a></li>
+          <li><a class="nav-pill" href="">Khách hàng</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- MAIN GIỐNG DASHBOARD -->
+    <main class="container">
+      
+      <!-- WELCOME CARD (FORMAT ĐÃ CHỐT) -->
+      <article class="card highlight welcome-card">
+        <h2>Kho linh kiện</h2>
+        <h1>Theo dõi tình trạng tồn kho từng mặt hàng.</h1>
+        <br> </br>
+        <small>
+          <a class="btn btn--primary" href="add.html">+ Thêm mới</a>
+        </small>
+      </article>
+
+      <!-- TABLE GIỐNG DASHBOARD FORMAT -->
+      <div class="card table-card">
+        <div class="table-actions">
+          <input type="search" placeholder="Tìm linh kiện..." />
+
+          <select>
+            <option>Tất cả danh mục</option>
+            <option>Điện trở</option>
+            <option>Tụ điện</option>
+            <option>IC</option>
+          </select>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Mã SKU</th>
+              <th>Tên sản phẩm</th>
+              <th>Danh mục</th>
+              <th>Tồn kho</th>
+              <th>Giá bán</th>
+              <th>Trạng thái</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>RES-220</td>
+              <td>Điện trở 220Ω</td>
+              <td>Điện trở</td>
+              <td>850</td>
+              <td>500₫</td>
+              <td><span class="badge">Sẵn hàng</span></td>
+            </tr>
+
+            <tr>
+              <td>CAP-10uF</td>
+              <td>Tụ 10µF 16V</td>
+              <td>Tụ điện</td>
+              <td>95</td>
+              <td>1.200₫</td>
+              <td><span class="badge badge--warning">Sắp hết</span></td>
+            </tr>
+
+            <tr>
+              <td>IC-555</td>
+              <td>Timer IC NE555</td>
+              <td>IC</td>
+              <td>40</td>
+              <td>4.500₫</td>
+              <td><span class="badge badge--danger">Hết hàng</span></td>
+            </tr>
+
+            <tr>
+              <td>LED-RED</td>
+              <td>LED đỏ 5mm</td>
+              <td>LED</td>
+              <td>1.250</td>
+              <td>700₫</td>
+              <td><span class="badge">Sẵn hàng</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <h4>Linh Kiện Điện Tử</h4>
+          <p>Chuyên sỉ & lẻ linh kiện chính hãng - giao nhanh 2h.</p>
+        </div>
+
+        <div>
+          <h4>Hỗ trợ</h4>
+          <p>Hotline: 1900 6868</p>
+          <p>Email: support@linhkien.vn</p>
+        </div>
+
+        <div>
+          <h4>Chi nhánh</h4>
+          <p>Quận 1, TP.HCM</p>
+          <p>Cầu Giấy, Hà Nội</p>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>

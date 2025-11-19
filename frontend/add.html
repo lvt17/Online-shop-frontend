@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linh Kiện Điện Tử - Thêm sản phẩm</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top-nav">
+        <div class="logo">Linh Kiện Điện Tử</div>
+        <div class="search-bar">
+          <input type="text" placeholder="Tìm kiếm linh kiện, phụ kiện..." />
+          <button>Tìm kiếm</button>
+        </div>
+        <div class="quick-actions">
+          <span>Xin chào, Admin</span>
+          <span data-cart-count>0</span>
+          <a href="dashboard.html">Dashboard</a>
+        </div>
+        <button class="mobile-toggle">☰</button>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a class="nav-pill" href="dashboard.html">Bảng điều khiển</a></li>
+          <li><a class="nav-pill" href="add.html">Thêm sản phẩm</a></li>
+          <li><a class="nav-pill" href="edit.html">Sửa sản phẩm</a></li>
+          <li><a class="nav-pill" href="table.html">Kho</a></li>
+
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="section-header">
+        <h2>Thêm sản phẩm mới</h2>
+        <a href="products.html">Xem cửa hàng</a>
+      </div>
+
+      <div class="card">
+        <form>
+          <div class="form-group">
+            <label>Tên sản phẩm</label>
+            <input type="text" placeholder="Ví dụ: Module ESP32 S3" />
+          </div>
+          <div class="form-group">
+            <label>Danh mục (LK_LoaiSanPham)</label>
+            <select>
+              <option value="11">Board phát triển</option>
+              <option value="2">Cảm biến</option>
+              <option value="6">Module</option>
+              <option value="7">Nguồn</option>
+              <option value="9">Công cụ</option>
+              <option value="12">Raspberry Pi</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Giá bán (₫)</label>
+            <input type="number" placeholder="ví dụ: 450000" />
+          </div>
+          <div class="form-group">
+            <label>Tồn kho</label>
+            <input type="number" placeholder="100" />
+          </div>
+          <div class="form-group">
+            <label>Nhà cung cấp (LK_NhaCungCap)</label>
+            <select>
+              <option value="1">ABC Tech</option>
+              <option value="2">LKD Việt</option>
+              <option value="3">Điện Tử Minh Khang</option>
+              <option value="4">Nam Phong Electronics</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Ảnh sản phẩm (cột Anh)</label>
+            <input type="text" placeholder="ví dụ: esp32.jpg" />
+          </div>
+          <div class="form-group">
+            <label>Mô tả chi tiết</label>
+            <textarea placeholder="Thông số kỹ thuật, ưu điểm..."></textarea>
+          </div>
+          <button class="btn-primary">Lưu sản phẩm</button>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <h4>Linh Kiện Điện Tử</h4>
+          <p>Chuyên sỉ & lẻ linh kiện chính hãng - giao nhanh 2h.</p>
+        </div>
+        <div>
+          <h4>Hỗ trợ</h4>
+          <p>Hotline: 1900 6868</p>
+          <p>Email: support@linhkien.vn</p>
+        </div>
+        <div>
+          <h4>Chi nhánh</h4>
+          <p>Quận 1, TP.HCM</p>
+          <p>Cầu Giấy, Hà Nội</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>
